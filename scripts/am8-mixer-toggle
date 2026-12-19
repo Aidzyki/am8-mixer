@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+if pgrep -x am8-mixer >/dev/null 2>&1; then
+  pkill -x am8-mixer
+  exit 0
+fi
+
+/home/zyki/.local/bin/am8-mixer &
+pid=$!
+
+ADDR=""
+for _ in $(seq 1 80); do
+  ADDR=$(hyprctl clients -j 2>/dev/null | python3 -c "
+import sys, json
+try:
+    for w in json.load(sys.stdin):
+        if (w.get('title') or '').strip() == 'am8-mixer':
+            print(w.get('address', ''))
+            break
+except Exception:
+    pass
+" 2>/dev/null)
+  [ -n "$ADDR" ] && break
+  sleep 0.05
+done
+
+if [ -n "$ADDR" ]; then
+  sleep 0.1
+  hyprctl dispatch focuswindow "address:$ADDR" >/dev/null 2>&1 || true
+  hyprctl dispatch setfloating "address:$ADDR" >/dev/null 2>&1 || true
+  hyprctl dispatch pin "address:$ADDR" >/dev/null 2>&1 || true
+  hyprctl dispatch resizewindowpixel "exact 460 500,address:$ADDR" >/dev/null 2>&1 || true
+  hyprctl dispatch centerwindow >/dev/null 2>&1 || true
+fi
+
+wait "$pid" 2>/dev/null || true
