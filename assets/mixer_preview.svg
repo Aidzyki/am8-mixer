@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 620" width="560" height="620">
+  <rect width="560" height="620" rx="14" fill="#0b0e14" stroke="#283242" stroke-width="1.5"/>
+  <g font-family="monospace">
+    <text x="20" y="36" fill="#f8fafc" font-size="17" font-weight="800">KRUL // AM8 MIXER</text>
+    <text x="540" y="36" text-anchor="end" fill="#7d8898" font-size="12">apps: 2  •  out: 2  •  mic: 2  ↻</text>
+
+    <rect x="20" y="54" width="166" height="34" rx="7" fill="#062e1a" stroke="#4ade80"/>
+    <text x="103" y="76" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="700">MIC LIVE</text>
+
+    <rect x="197" y="54" width="166" height="34" rx="7" fill="#1c2330" stroke="#283242"/>
+    <text x="280" y="76" text-anchor="middle" fill="#22d3ee" font-size="12" font-weight="700">MASTER ON</text>
+
+    <rect x="374" y="54" width="166" height="34" rx="7" fill="#1c2330" stroke="#283242"/>
+    <text x="457" y="76" text-anchor="middle" fill="#e6edf3" font-size="12" font-weight="700">MUTE APPS</text>
+
+    <rect x="20" y="100" width="64" height="24" rx="6" fill="#38bdf8"/>
+    <text x="52" y="116" text-anchor="middle" fill="#0b0e14" font-size="11" font-weight="700">ALL</text>
+    <rect x="92" y="100" width="64" height="24" rx="6" fill="#1c2330" stroke="#283242"/>
+    <text x="124" y="116" text-anchor="middle" fill="#7d8898" font-size="11" font-weight="700">APPS</text>
+    <rect x="164" y="100" width="84" height="24" rx="6" fill="#1c2330" stroke="#283242"/>
+    <text x="206" y="116" text-anchor="middle" fill="#7d8898" font-size="11" font-weight="700">OUTPUTS</text>
+    <rect x="256" y="100" width="64" height="24" rx="6" fill="#1c2330" stroke="#283242"/>
+    <text x="288" y="116" text-anchor="middle" fill="#7d8898" font-size="11" font-weight="700">MICS</text>
+
+    <line x1="20" y1="138" x2="540" y2="138" stroke="#1f242c"/>
+    <text x="20" y="160" fill="#22d3ee" font-size="11" font-weight="700">APPS  •  VOLUME &amp; ROUTING</text>
+
+    <rect x="20" y="170" width="520" height="98" rx="8" fill="#131820" stroke="#283242"/>
+    <text x="34" y="194" fill="#e6edf3" font-size="13" font-weight="700">Spotify</text>
+    <text x="454" y="194" fill="#22d3ee" font-size="12">35%</text>
+    <rect x="484" y="178" width="44" height="22" rx="6" fill="#062e1a" stroke="#166534"/>
+    <text x="506" y="193" text-anchor="middle" fill="#4ade80" font-size="11" font-weight="700">ON</text>
+    <rect x="34" y="208" width="494" height="6" rx="3" fill="#1c2330"/>
+    <rect x="34" y="208" width="120" height="6" rx="3" fill="#38bdf8"/>
+    <text x="34" y="246" fill="#7d8898" font-size="11">→ Вывод:</text>
+    <rect x="102" y="229" width="426" height="26" rx="5" fill="#1c2330" stroke="#283242"/>
+    <text x="114" y="246" fill="#38bdf8" font-size="11.5">Headphones / Stream Sink ▾</text>
+
+    <text x="20" y="294" fill="#38bdf8" font-size="11" font-weight="700">OUTPUTS  •  HEADPHONES / SPEAKERS</text>
+    <rect x="20" y="304" width="520" height="72" rx="8" fill="#131820" stroke="#38bdf8"/>
+    <rect x="34" y="316" width="24" height="22" rx="5" fill="#2e2408" stroke="#facc15"/>
+    <text x="46" y="331" text-anchor="middle" fill="#facc15" font-size="12">★</text>
+    <text x="68" y="332" fill="#e6edf3" font-size="12.5" font-weight="700">FIFINE AM8 / Headset</text>
+    <text x="454" y="332" fill="#38bdf8" font-size="12">100%</text>
+    <rect x="484" y="316" width="44" height="22" rx="6" fill="#062e1a" stroke="#166534"/>
+    <text x="506" y="331" text-anchor="middle" fill="#4ade80" font-size="11" font-weight="700">ON</text>
+    <rect x="34" y="352" width="494" height="6" rx="3" fill="#1c2330"/>
+    <rect x="34" y="352" width="330" height="6" rx="3" fill="#38bdf8"/>
+
+    <text x="20" y="402" fill="#4ade80" font-size="11" font-weight="700">INPUTS  •  MICROPHONES</text>
+    <rect x="20" y="412" width="520" height="72" rx="8" fill="#131820" stroke="#4ade80"/>
+    <rect x="34" y="424" width="24" height="22" rx="5" fill="#2e2408" stroke="#facc15"/>
+    <text x="46" y="439" text-anchor="middle" fill="#facc15" font-size="12">★</text>
+    <text x="68" y="440" fill="#e6edf3" font-size="12.5" font-weight="700">FIFINE Tank3 / AM8 Mic</text>
+    <text x="454" y="440" fill="#4ade80" font-size="12">90%</text>
+    <rect x="484" y="424" width="44" height="22" rx="6" fill="#062e1a" stroke="#166534"/>
+    <text x="506" y="439" text-anchor="middle" fill="#4ade80" font-size="11" font-weight="700">ON</text>
+    <rect x="34" y="460" width="494" height="6" rx="3" fill="#1c2330"/>
+    <rect x="34" y="460" width="295" height="6" rx="3" fill="#4ade80"/>
+
+    <rect x="20" y="502" width="520" height="96" rx="8" fill="#131820" stroke="#283242" stroke-dasharray="4 4"/>
+    <text x="280" y="544" text-anchor="middle" fill="#7d8898" font-size="12">Обновление в реальном времени через pactl</text>
+    <text x="280" y="566" text-anchor="middle" fill="#94a3b8" font-size="11">Фон: ~/.local/share/am8-mixer/bg.png (опционально)</text>
+  </g>
+</svg>

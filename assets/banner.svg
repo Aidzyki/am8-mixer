@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="55%" stop-color="#131820"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow2)"/>
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="17" fill="none" stroke="#283242" stroke-width="1.5"/>
+
+  <circle cx="88" cy="72" r="7" fill="#4ade80"/>
+  <circle cx="88" cy="72" r="13" fill="#4ade80" fill-opacity="0.20"/>
+  <text x="112" y="77" fill="#cbd5e1" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">STREAM DECK  •  PER-APP ROUTING  •  PIPEWIRE / PULSE</text>
+
+  <text x="80" y="168" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="68" font-weight="900" letter-spacing="3">KRUL // AM8 MIXER</text>
+  <rect x="82" y="184" width="260" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <text x="82" y="224" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="500">Компактный звуковой пульт для стримов на Linux • Роутинг приложений, быстрый mute и дефолты</text>
+
+  <g font-family="monospace" font-size="14" font-weight="700">
+    <rect x="82" y="252" width="205" height="34" rx="8" fill="#0f293a" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <text x="184" y="274" text-anchor="middle" fill="#67e8f9">RUST + EGUI / EFRAME</text>
+
+    <rect x="302" y="252" width="215" height="34" rx="8" fill="#052e16" stroke="#4ade80" stroke-opacity="0.5"/>
+    <text x="409" y="274" text-anchor="middle" fill="#86efac">MIC / MASTER / APPS MUTE</text>
+
+    <rect x="532" y="252" width="215" height="34" rx="8" fill="#172554" stroke="#60a5fa" stroke-opacity="0.5"/>
+    <text x="639" y="274" text-anchor="middle" fill="#93c5fd">APP -&gt; SINK ROUTING</text>
+
+    <rect x="762" y="252" width="225" height="34" rx="8" fill="#27200a" stroke="#facc15" stroke-opacity="0.5"/>
+    <text x="874" y="274" text-anchor="middle" fill="#fde047">HYPRLAND FLOAT READY</text>
+  </g>
+</svg>
