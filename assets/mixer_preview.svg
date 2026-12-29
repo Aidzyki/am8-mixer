@@ -1,65 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 620" width="560" height="620">
-  <rect width="560" height="620" rx="14" fill="#0b0e14" stroke="#283242" stroke-width="1.5"/>
-  <g font-family="monospace">
-    <text x="20" y="36" fill="#f8fafc" font-size="17" font-weight="800">KRUL // AM8 MIXER</text>
-    <text x="540" y="36" text-anchor="end" fill="#7d8898" font-size="12">apps: 2  •  out: 2  •  mic: 2  ↻</text>
-
-    <rect x="20" y="54" width="166" height="34" rx="7" fill="#062e1a" stroke="#4ade80"/>
-    <text x="103" y="76" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="700">MIC LIVE</text>
-
-    <rect x="197" y="54" width="166" height="34" rx="7" fill="#1c2330" stroke="#283242"/>
-    <text x="280" y="76" text-anchor="middle" fill="#22d3ee" font-size="12" font-weight="700">MASTER ON</text>
-
-    <rect x="374" y="54" width="166" height="34" rx="7" fill="#1c2330" stroke="#283242"/>
-    <text x="457" y="76" text-anchor="middle" fill="#e6edf3" font-size="12" font-weight="700">MUTE APPS</text>
-
-    <rect x="20" y="100" width="64" height="24" rx="6" fill="#38bdf8"/>
-    <text x="52" y="116" text-anchor="middle" fill="#0b0e14" font-size="11" font-weight="700">ALL</text>
-    <rect x="92" y="100" width="64" height="24" rx="6" fill="#1c2330" stroke="#283242"/>
-    <text x="124" y="116" text-anchor="middle" fill="#7d8898" font-size="11" font-weight="700">APPS</text>
-    <rect x="164" y="100" width="84" height="24" rx="6" fill="#1c2330" stroke="#283242"/>
-    <text x="206" y="116" text-anchor="middle" fill="#7d8898" font-size="11" font-weight="700">OUTPUTS</text>
-    <rect x="256" y="100" width="64" height="24" rx="6" fill="#1c2330" stroke="#283242"/>
-    <text x="288" y="116" text-anchor="middle" fill="#7d8898" font-size="11" font-weight="700">MICS</text>
-
-    <line x1="20" y1="138" x2="540" y2="138" stroke="#1f242c"/>
-    <text x="20" y="160" fill="#22d3ee" font-size="11" font-weight="700">APPS  •  VOLUME &amp; ROUTING</text>
-
-    <rect x="20" y="170" width="520" height="98" rx="8" fill="#131820" stroke="#283242"/>
-    <text x="34" y="194" fill="#e6edf3" font-size="13" font-weight="700">Spotify</text>
-    <text x="454" y="194" fill="#22d3ee" font-size="12">35%</text>
-    <rect x="484" y="178" width="44" height="22" rx="6" fill="#062e1a" stroke="#166534"/>
-    <text x="506" y="193" text-anchor="middle" fill="#4ade80" font-size="11" font-weight="700">ON</text>
-    <rect x="34" y="208" width="494" height="6" rx="3" fill="#1c2330"/>
-    <rect x="34" y="208" width="120" height="6" rx="3" fill="#38bdf8"/>
-    <text x="34" y="246" fill="#7d8898" font-size="11">→ Вывод:</text>
-    <rect x="102" y="229" width="426" height="26" rx="5" fill="#1c2330" stroke="#283242"/>
-    <text x="114" y="246" fill="#38bdf8" font-size="11.5">Headphones / Stream Sink ▾</text>
-
-    <text x="20" y="294" fill="#38bdf8" font-size="11" font-weight="700">OUTPUTS  •  HEADPHONES / SPEAKERS</text>
-    <rect x="20" y="304" width="520" height="72" rx="8" fill="#131820" stroke="#38bdf8"/>
-    <rect x="34" y="316" width="24" height="22" rx="5" fill="#2e2408" stroke="#facc15"/>
-    <text x="46" y="331" text-anchor="middle" fill="#facc15" font-size="12">★</text>
-    <text x="68" y="332" fill="#e6edf3" font-size="12.5" font-weight="700">FIFINE AM8 / Headset</text>
-    <text x="454" y="332" fill="#38bdf8" font-size="12">100%</text>
-    <rect x="484" y="316" width="44" height="22" rx="6" fill="#062e1a" stroke="#166534"/>
-    <text x="506" y="331" text-anchor="middle" fill="#4ade80" font-size="11" font-weight="700">ON</text>
-    <rect x="34" y="352" width="494" height="6" rx="3" fill="#1c2330"/>
-    <rect x="34" y="352" width="330" height="6" rx="3" fill="#38bdf8"/>
-
-    <text x="20" y="402" fill="#4ade80" font-size="11" font-weight="700">INPUTS  •  MICROPHONES</text>
-    <rect x="20" y="412" width="520" height="72" rx="8" fill="#131820" stroke="#4ade80"/>
-    <rect x="34" y="424" width="24" height="22" rx="5" fill="#2e2408" stroke="#facc15"/>
-    <text x="46" y="439" text-anchor="middle" fill="#facc15" font-size="12">★</text>
-    <text x="68" y="440" fill="#e6edf3" font-size="12.5" font-weight="700">FIFINE Tank3 / AM8 Mic</text>
-    <text x="454" y="440" fill="#4ade80" font-size="12">90%</text>
-    <rect x="484" y="424" width="44" height="22" rx="6" fill="#062e1a" stroke="#166534"/>
-    <text x="506" y="439" text-anchor="middle" fill="#4ade80" font-size="11" font-weight="700">ON</text>
-    <rect x="34" y="460" width="494" height="6" rx="3" fill="#1c2330"/>
-    <rect x="34" y="460" width="295" height="6" rx="3" fill="#4ade80"/>
-
-    <rect x="20" y="502" width="520" height="96" rx="8" fill="#131820" stroke="#283242" stroke-dasharray="4 4"/>
-    <text x="280" y="544" text-anchor="middle" fill="#7d8898" font-size="12">Обновление в реальном времени через pactl</text>
-    <text x="280" y="566" text-anchor="middle" fill="#94a3b8" font-size="11">Фон: ~/.local/share/am8-mixer/bg.png (опционально)</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="1000" viewBox="0 0 460 500" font-family="Open Sans,Arial,sans-serif">
+<rect x="0" y="0" width="460" height="500" rx="16" fill="#111218"/>
+<rect x="17" y="23.5" width="3" height="7" rx="1.5" fill="#c0b3ff"/>
+<rect x="22" y="19.5" width="3" height="15" rx="1.5" fill="#c0b3ff"/>
+<rect x="27" y="16.0" width="3" height="22" rx="1.5" fill="#c0b3ff"/>
+<rect x="32" y="21.0" width="3" height="12" rx="1.5" fill="#c0b3ff"/>
+<rect x="37" y="24.0" width="3" height="6" rx="1.5" fill="#c0b3ff"/>
+<text x="52" y="34" font-size="21" font-weight="700" fill="#f3f3fa" text-anchor="start">AM8 Mixer</text>
+<rect x="230" y="12" width="144" height="30" rx="10" fill="#1d1e27"/>
+<path transform="translate(238.0 19.0) scale(0.6666666666666666)" d="M3 9H7L12 5V19L7 15H3ZM3 3L21 21" stroke="#f3f3fa" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262" y="31" font-size="13" font-weight="400" fill="#f3f3fa" text-anchor="start">Заглушить все</text>
+<path transform="translate(386.0 17.0) scale(0.8333333333333334)" d="M20 7a8 8 0 1 0 .5 8M20 2v5h-5" stroke="#a9aabe" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(422.0 17.0) scale(0.8333333333333334)" d="M5 5L19 19M5 19L19 5" stroke="#a9aabe" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="16" y="54" width="209" height="116" rx="17" fill="#ffbea5"/>
+<text x="31" y="80" font-size="14" font-weight="700" fill="#111218" text-anchor="start">Микрофон</text>
+<text x="31" y="109" font-size="31" font-weight="700" fill="#111218" text-anchor="start">84</text>
+<text x="67" y="109" font-size="17" font-weight="700" fill="#111218" text-anchor="start">%</text>
+<rect x="174" y="69" width="38" height="38" rx="19" fill="#fff0eb"/>
+<path transform="translate(181.5 76.5) scale(0.9583333333333334)" d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0ZM5 10a7 7 0 0 0 14 0M12 17v5M9 22h6" stroke="#111218" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="123" width="177" height="6" rx="3" fill="#d69984"/>
+<rect x="32" y="123" width="99.12" height="6" rx="3" fill="#111218"/>
+<rect x="150.0" y="122" width="1.5" height="8" rx="1" fill="#111218"/>
+<rect x="125.12" y="120" width="12" height="12" rx="6" fill="#111218"/>
+<text x="31" y="155" font-size="13" font-weight="400" fill="#111218" text-anchor="start">Fifine Microphone</text>
+<path transform="translate(194.0 143.0) scale(0.6666666666666666)" d="M6 9L12 15 18 9" stroke="#111218" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="235" y="54" width="209" height="116" rx="17" fill="#c0b3ff"/>
+<text x="250" y="80" font-size="14" font-weight="700" fill="#111218" text-anchor="start">Выход</text>
+<text x="250" y="109" font-size="31" font-weight="700" fill="#111218" text-anchor="start">100</text>
+<text x="304" y="109" font-size="17" font-weight="700" fill="#111218" text-anchor="start">%</text>
+<rect x="393" y="69" width="38" height="38" rx="19" fill="#f2edff"/>
+<path transform="translate(400.5 76.5) scale(0.9583333333333334)" d="M3 9H7L12 5V19L7 15H3ZM16 9q3 3 0 6M19 6q6 6 0 12" stroke="#111218" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="251" y="123" width="177" height="6" rx="3" fill="#988bcf"/>
+<rect x="251" y="123" width="118.0" height="6" rx="3" fill="#111218"/>
+<rect x="369.0" y="122" width="1.5" height="8" rx="1" fill="#988bcf"/>
+<rect x="363.0" y="120" width="12" height="12" rx="6" fill="#111218"/>
+<text x="250" y="155" font-size="13" font-weight="400" fill="#111218" text-anchor="start">Встроенное аудио</text>
+<path transform="translate(413.0 143.0) scale(0.6666666666666666)" d="M6 9L12 15 18 9" stroke="#111218" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="16" y="184" width="428" height="36" rx="11" fill="#1d1e27"/>
+<rect x="19" y="187" width="68" height="30" rx="8" fill="#403b59"/>
+<text x="53" y="207" font-size="13.5" font-weight="700" fill="#e1daff" text-anchor="middle">Все</text>
+<text x="159" y="207" font-size="13.5" font-weight="400" fill="#a9aabe" text-anchor="middle">Приложения</text>
+<text x="285" y="207" font-size="13.5" font-weight="400" fill="#a9aabe" text-anchor="middle">Выходы</text>
+<text x="391" y="207" font-size="13.5" font-weight="400" fill="#a9aabe" text-anchor="middle">Входы</text>
+<text x="18" y="247" font-size="15" font-weight="700" fill="#f3f3fa" text-anchor="start">Приложения</text>
+<text x="137" y="247" font-size="13" font-weight="700" fill="#a9aabe" text-anchor="start">1</text>
+<text x="18" y="345" font-size="15" font-weight="700" fill="#f3f3fa" text-anchor="start">Выходы</text>
+<text x="91" y="345" font-size="13" font-weight="700" fill="#a9aabe" text-anchor="start">2</text>
+<rect x="16" y="258" width="423" height="62" rx="13" fill="#1d1e27"/>
+<rect x="27" y="271" width="36" height="36" rx="18" fill="#353147"/>
+<path transform="translate(35.0 279.0) scale(0.8333333333333334)" d="M8 18V6L20 3V15M8 10L20 7M8 18a3 3 0 1 0 0 .1M20 15a3 3 0 1 0 0 .1" stroke="#c0b3ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72" y="282" font-size="15" font-weight="700" fill="#f3f3fa" text-anchor="start">Music</text>
+<text x="386" y="282" font-size="14" font-weight="700" fill="#c0b3ff" text-anchor="end">49%</text>
+<text x="72" y="307" font-size="12.5" font-weight="400" fill="#a9aabe" text-anchor="start">Наушники</text>
+<path transform="translate(202.5 294.5) scale(0.625)" d="M6 9L12 15 18 9" stroke="#a9aabe" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="232" y="299" width="154" height="6" rx="3" fill="#404151"/>
+<rect x="232" y="299" width="50.306666666666665" height="6" rx="3" fill="#c0b3ff"/>
+<rect x="334.6666666666667" y="298" width="1.5" height="8" rx="1" fill="#c0b3ff"/>
+<rect x="276.3066666666667" y="296" width="12" height="12" rx="6" fill="#c0b3ff"/>
+<path transform="translate(404.0 279.0) scale(0.8333333333333334)" d="M3 9H7L12 5V19L7 15H3ZM16 9q3 3 0 6M19 6q6 6 0 12" stroke="#f3f3fa" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="16" y="356" width="423" height="62" rx="13" fill="#1d1e27"/>
+<rect x="27" y="369" width="36" height="36" rx="18" fill="#353147"/>
+<path transform="translate(35.0 377.0) scale(0.8333333333333334)" d="M3 18V12a9 9 0 0 1 18 0v6M3 12h4v7h-4zM21 12h-4v7h4z" stroke="#c0b3ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72" y="380" font-size="15" font-weight="700" fill="#f3f3fa" text-anchor="start">Наушники</text>
+<text x="386" y="380" font-size="14" font-weight="700" fill="#c0b3ff" text-anchor="end">65%</text>
+<text x="72" y="405" font-size="12.5" font-weight="400" fill="#a9aabe" text-anchor="start">Сделать основным</text>
+<rect x="232" y="397" width="154" height="6" rx="3" fill="#404151"/>
+<rect x="232" y="397" width="66.73333333333333" height="6" rx="3" fill="#c0b3ff"/>
+<rect x="334.6666666666667" y="396" width="1.5" height="8" rx="1" fill="#c0b3ff"/>
+<rect x="292.73333333333335" y="394" width="12" height="12" rx="6" fill="#c0b3ff"/>
+<path transform="translate(404.0 377.0) scale(0.8333333333333334)" d="M3 9H7L12 5V19L7 15H3ZM16 9q3 3 0 6M19 6q6 6 0 12" stroke="#f3f3fa" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="16" y="422" width="423" height="62" rx="13" fill="#1d1e27"/>
+<rect x="27" y="435" width="36" height="36" rx="18" fill="#353147"/>
+<path transform="translate(35.0 443.0) scale(0.8333333333333334)" d="M3 18V12a9 9 0 0 1 18 0v6M3 12h4v7h-4zM21 12h-4v7h4z" stroke="#c0b3ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72" y="446" font-size="15" font-weight="700" fill="#f3f3fa" text-anchor="start">Встроенное аудио</text>
+<text x="386" y="446" font-size="14" font-weight="700" fill="#c0b3ff" text-anchor="end">100%</text>
+<path transform="translate(71.5 458.5) scale(0.625)" d="M4 12L10 18 20 6" stroke="#c0b3ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="92" y="471" font-size="12.5" font-weight="400" fill="#c0b3ff" text-anchor="start">По умолчанию</text>
+<rect x="232" y="463" width="154" height="6" rx="3" fill="#404151"/>
+<rect x="232" y="463" width="102.66666666666667" height="6" rx="3" fill="#c0b3ff"/>
+<rect x="334.6666666666667" y="462" width="1.5" height="8" rx="1" fill="#404151"/>
+<rect x="328.6666666666667" y="460" width="12" height="12" rx="6" fill="#c0b3ff"/>
+<path transform="translate(404.0 443.0) scale(0.8333333333333334)" d="M3 9H7L12 5V19L7 15H3ZM16 9q3 3 0 6M19 6q6 6 0 12" stroke="#f3f3fa" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>
